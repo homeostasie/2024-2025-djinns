@@ -59,6 +59,11 @@ img: $(FIGOBJ)
 	mv 5x3-ie.pdf '$(PDFDIR)'/5x3-ie.pdf
 
 
+3rem:
+	pdflatex 5x3-triangles/5x3-remed.tex
+	pdflatex 5x3-triangles/5x3-remed.tex
+	mv 5x3-remed.pdf '$(PDFDIR)'/5x3-remed.pdf
+
 DM1:
 	pdflatex 5xDM/5x1-dm-apollo.tex
 	pdflatex 5xDM/5x1-dm-apollo.tex
